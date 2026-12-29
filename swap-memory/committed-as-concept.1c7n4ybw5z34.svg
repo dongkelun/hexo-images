@@ -1,0 +1,18 @@
+<svg viewBox="0 0 680 250" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>VIRT、Committed_AS、RSS 的关系</title>
+<desc>VIRT 是预留地址空间，Committed_AS 是内核记账的承诺量，RSS 是真正写过的物理页</desc>
+<style>
+  .t { font: 13px -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #24292f; }
+  .ts { font: 12px -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #57606a; }
+  .th { font: 14px -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #24292f; font-weight: 500; }
+  .bl { font: 12px -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0969da; }
+</style>
+<rect x="90" y="40" width="500" height="165" rx="14" fill="#f6f8fa" stroke="#8c959f" stroke-width="1"/>
+<text class="th" x="115" y="70">VIRT / VmSize</text>
+<text class="ts" x="115" y="92">预留的地址空间，只是划范围</text>
+<rect x="120" y="108" width="440" height="76" rx="10" fill="#ddf4ff" stroke="#54aeff" stroke-width="1"/>
+<text class="th" x="145" y="136">Committed_AS</text>
+<text class="ts" x="145" y="158">内核记账的承诺量，全系统累加</text>
+<rect x="340" y="158" width="200" height="18" rx="4" fill="#0969da"/>
+<text class="bl" x="440" y="200" text-anchor="middle">RSS — 真正写过的物理页</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg viewBox="0 0 680 350" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>/proc/meminfo 的来源与关键字段</title>
+<desc>内核内存数据经 procfs 暴露为 /proc/meminfo 虚拟文件，包含物理内存、缓存共享、swap 与账本三类关键字段</desc>
+<style>
+  .t { font: 14px -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #24292f; }
+  .ts { font: 12px -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #57606a; }
+  .th { font: 14px -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #24292f; font-weight: 500; }
+</style>
+<defs>
+  <marker id="arrowhead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M2 1L8 5L2 9" fill="none" stroke="#57606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+</defs>
+<rect x="250" y="30" width="180" height="56" rx="8" fill="#f6f8fa" stroke="#8c959f" stroke-width="1"/>
+<text class="th" x="340" y="50" text-anchor="middle" dominant-baseline="central">内核内存数据</text>
+<text class="ts" x="340" y="68" text-anchor="middle" dominant-baseline="central">实时统计，不在磁盘上</text>
+<line x1="340" y1="86" x2="340" y2="120" stroke="#57606a" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+<rect x="230" y="120" width="220" height="56" rx="8" fill="#ddf4ff" stroke="#54aeff" stroke-width="1"/>
+<text class="th" x="340" y="140" text-anchor="middle" dominant-baseline="central">/proc/meminfo</text>
+<text class="ts" x="340" y="158" text-anchor="middle" dominant-baseline="central">procfs 虚拟文件</text>
+<line x1="340" y1="176" x2="340" y2="200" stroke="#8c959f" stroke-width="1"/>
+<line x1="130" y1="200" x2="550" y2="200" stroke="#8c959f" stroke-width="1"/>
+<line x1="130" y1="200" x2="130" y2="224" stroke="#57606a" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+<line x1="340" y1="200" x2="340" y2="224" stroke="#57606a" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+<line x1="550" y1="200" x2="550" y2="224" stroke="#57606a" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+<rect x="40" y="224" width="180" height="96" rx="10" fill="#ddf4ff" stroke="#54aeff" stroke-width="1"/>
+<text class="th" x="130" y="246" text-anchor="middle" dominant-baseline="central">物理内存</text>
+<text class="ts" x="130" y="272" text-anchor="middle" dominant-baseline="central">MemTotal</text>
+<text class="ts" x="130" y="292" text-anchor="middle" dominant-baseline="central">MemFree</text>
+<text class="ts" x="130" y="312" text-anchor="middle" dominant-baseline="central">MemAvailable</text>
+<rect x="250" y="224" width="180" height="96" rx="10" fill="#ddf4ff" stroke="#54aeff" stroke-width="1"/>
+<text class="th" x="340" y="246" text-anchor="middle" dominant-baseline="central">缓存与共享</text>
+<text class="ts" x="340" y="272" text-anchor="middle" dominant-baseline="central">Buffers</text>
+<text class="ts" x="340" y="292" text-anchor="middle" dominant-baseline="central">Cached</text>
+<text class="ts" x="340" y="312" text-anchor="middle" dominant-baseline="central">Shmem</text>
+<rect x="460" y="224" width="180" height="96" rx="10" fill="#ddf4ff" stroke="#54aeff" stroke-width="1"/>
+<text class="th" x="550" y="246" text-anchor="middle" dominant-baseline="central">swap 与账本</text>
+<text class="ts" x="550" y="272" text-anchor="middle" dominant-baseline="central">SwapTotal</text>
+<text class="ts" x="550" y="292" text-anchor="middle" dominant-baseline="central">Committed_AS</text>
+<text class="ts" x="550" y="312" text-anchor="middle" dominant-baseline="central">CommitLimit</text>
+</svg>
